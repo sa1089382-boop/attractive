@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /private
+Disallow: /checkout
+Disallow: /api/
+
+Sitemap: https://lombokattractive.com/sitemap.xml
+Host: https://lombokattractive.com
